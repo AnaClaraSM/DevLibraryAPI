@@ -12,6 +12,7 @@ Cada livro deverá possuir, no mínimo, as seguintes informações:
 | Atributo | Descrição |
 | :--- | :--- |
 | **ID** | Identificador único |
+| **ISBN** | Código numérico de padronização internacional |
 | **Título** | Nome do livro |
 | **Autor** | Autor da obra |
 | **Categoria** | Assunto principal |
