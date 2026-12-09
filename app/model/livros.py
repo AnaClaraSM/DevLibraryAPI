@@ -1,4 +1,4 @@
-from pydantic import BaseModel, Field, NonNegativeInt, Optional, PositiveInt
+from pydantic import BaseModel, NonNegativeInt, PositiveInt
 from pydantic_extra_types.isbn import ISBN
 
 class Livro(BaseModel):
