@@ -47,7 +47,7 @@ Cada livro deverá possuir, no mínimo, as seguintes informações:
 * **Método:** `GET`
 * **Caminho:** `https://devlibraryapi.com.br/livros`
 * **Entrada:** `None`
-* **Resposta:** `livros = [livro1={...}, livron2={...}, ..., livroN={...}]` (`200 OK`)
+* **Resposta:** `livros = [livro1={...}, livro2={...}, ..., livroN={...}]` (`200 OK`)
 * **Erros:** `404 Not Found` (recurso/lista não encontrado)
 
 ---
